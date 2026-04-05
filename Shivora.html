@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shivora Hospitality – Event Execution Experts in Jaipur</title>
+  <meta name="description" content="Shivora Hospitality is Jaipur's premier event execution company. White-label backend support, vendor management, on-ground execution for weddings, corporate events & more." />
+  <meta name="keywords" content="event execution Jaipur, hospitality staff Jaipur, event management backend, shadow support events, wedding execution Jaipur, corporate event management Rajasthan" />
+  <meta property="og:title" content="Shivora Hospitality – We Execute What Others Promise" />
+  <meta property="og:description" content="Jaipur-based event execution powerhouse. End-to-end backend support for event companies, corporates, and wedding planners." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --gold: #C9A84C;
+      --gold-light: #E8C96A;
+      --gold-dim: rgba(201,168,76,0.15);
+      --dark: #0A0A0A;
+      --dark-2: #111111;
+      --dark-3: #181818;
+      --dark-4: #222222;
+      --white: #FAFAFA;
+      --white-dim: rgba(250,250,250,0.65);
+      --white-subtle: rgba(250,250,250,0.08);
+      --border: rgba(201,168,76,0.2);
+      --radius: 12px;
+      --transition: 0.4s cubic-bezier(0.25,0.46,0.45,0.94);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--dark);
+      color: var(--white);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+    h1,h2,h3,h4 { font-family: 'Cormorant Garamond', serif; font-weight: 600; line-height: 1.15; }
+
+    /* ─── SCROLLBAR ─── */
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: var(--dark); }
+    ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 2px; }
+
+    /* ─── NAV ─── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      padding: 20px 60px;
+      display: flex; align-items: center; justify-content: space-between;
+      background: rgba(10,10,10,0.85);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+      transition: padding var(--transition);
+    }
+    nav.scrolled { padding: 14px 60px; }
+    .nav-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem; font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.04em;
+      text-decoration: none;
+    }
+    .nav-links { display: flex; gap: 36px; list-style: none; }
+    .nav-links a {
+      color: var(--white-dim); text-decoration: none;
+      font-size: 0.85rem; font-weight: 400; letter-spacing: 0.05em; text-transform: uppercase;
+      transition: color 0.3s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      padding: 10px 24px; border: 1px solid var(--gold);
+      color: var(--gold); background: transparent;
+      font-family: 'DM Sans', sans-serif; font-size: 0.8rem;
+      font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase;
+      cursor: pointer; border-radius: 4px; text-decoration: none;
+      transition: background var(--transition), color var(--transition);
+    }
+    .nav-cta:hover { background: var(--gold); color: var(--dark); }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+    .hamburger span { width: 24px; height: 1.5px; background: var(--gold); display: block; transition: 0.3s; }
+
+    /* ─── HERO ─── */
+    .hero {
+      min-height: 100vh;
+      display: flex; align-items: center; justify-content: center;
+      position: relative; overflow: hidden;
+      padding: 120px 60px 80px;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 60% 50% at 50% 100%, rgba(201,168,76,0.08) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 40% at 80% 20%, rgba(201,168,76,0.05) 0%, transparent 60%),
+        linear-gradient(160deg, #0A0A0A 0%, #0f0d07 50%, #0A0A0A 100%);
+    }
+    .hero-grid {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(201,168,76,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(201,168,76,0.04) 1px, transparent 1px);
+      background-size: 80px 80px;
+      mask-image: radial-gradient(ellipse 80% 60% at 50% 50%, black, transparent);
+    }
+    .hero-content {
+      position: relative; z-index: 1;
+      text-align: center; max-width: 900px; margin: 0 auto;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 18px; border: 1px solid var(--border);
+      border-radius: 50px; font-size: 0.75rem; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--gold); margin-bottom: 32px;
+      background: var(--gold-dim);
+      opacity: 0; animation: fadeUp 0.8s 0.2s forwards;
+    }
+    .hero-badge::before { content: '◆'; font-size: 0.5rem; }
+    .hero-title {
+      font-size: clamp(3.5rem, 8vw, 7rem);
+      font-weight: 700; letter-spacing: -0.02em;
+      color: var(--white); line-height: 1;
+      margin-bottom: 16px;
+      opacity: 0; animation: fadeUp 0.9s 0.4s forwards;
+    }
+    .hero-title span { color: var(--gold); }
+    .hero-tagline {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.4rem, 3vw, 2.2rem);
+      font-weight: 300; font-style: italic;
+      color: var(--white-dim); margin-bottom: 20px;
+      opacity: 0; animation: fadeUp 0.9s 0.55s forwards;
+    }
+    .hero-sub {
+      font-size: 1rem; color: var(--white-dim);
+      margin-bottom: 48px; font-weight: 300;
+      opacity: 0; animation: fadeUp 0.9s 0.7s forwards;
+    }
+    .hero-buttons {
+      display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;
+      opacity: 0; animation: fadeUp 0.9s 0.85s forwards;
+    }
+    .btn-primary {
+      padding: 16px 40px; background: var(--gold);
+      color: var(--dark); font-weight: 600; font-size: 0.9rem;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      border: none; border-radius: 4px; cursor: pointer;
+      text-decoration: none; transition: transform 0.3s, box-shadow 0.3s;
+      font-family: 'DM Sans', sans-serif;
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(201,168,76,0.35); }
+    .btn-outline {
+      padding: 16px 40px; background: transparent;
+      color: var(--white); font-weight: 400; font-size: 0.9rem;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      border: 1px solid rgba(250,250,250,0.25); border-radius: 4px;
+      cursor: pointer; text-decoration: none;
+      transition: border-color 0.3s, color 0.3s;
+      font-family: 'DM Sans', sans-serif;
+    }
+    .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+    .hero-stats {
+      display: flex; gap: 60px; justify-content: center; margin-top: 72px;
+      flex-wrap: wrap;
+      opacity: 0; animation: fadeUp 0.9s 1s forwards;
+    }
+    .hero-stat { text-align: center; }
+    .hero-stat .num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.8rem; font-weight: 700; color: var(--gold);
+      line-height: 1;
+    }
+    .hero-stat .label { font-size: 0.75rem; color: var(--white-dim); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 4px; }
+    .hero-scroll {
+      position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      opacity: 0; animation: fadeIn 1s 1.5s forwards;
+    }
+    .hero-scroll span { font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--white-dim); }
+    .scroll-line { width: 1px; height: 50px; background: linear-gradient(to bottom, var(--gold), transparent); animation: scrollPulse 2s infinite; }
+
+    /* ─── SECTION COMMONS ─── */
+    section { padding: 100px 60px; }
+    .section-label {
+      font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 16px; display: block;
+    }
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      color: var(--white); margin-bottom: 20px;
+    }
+    .section-sub { font-size: 1rem; color: var(--white-dim); max-width: 600px; line-height: 1.8; }
+    .section-divider { width: 60px; height: 1px; background: var(--gold); margin: 24px 0; }
+    .container { max-width: 1200px; margin: 0 auto; }
+
+    /* ─── PROBLEM ─── */
+    .problem { background: var(--dark-2); }
+    .problem-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px; margin-top: 60px;
+    }
+    .problem-card {
+      padding: 36px 28px; border: 1px solid rgba(255,255,255,0.06);
+      border-radius: var(--radius); background: var(--dark-3);
+      transition: border-color var(--transition), transform var(--transition);
+      position: relative; overflow: hidden;
+    }
+    .problem-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0; transition: opacity 0.4s;
+    }
+    .problem-card:hover { border-color: var(--border); transform: translateY(-4px); }
+    .problem-card:hover::before { opacity: 1; }
+    .problem-icon { font-size: 2rem; margin-bottom: 20px; }
+    .problem-card h3 { font-size: 1.3rem; margin-bottom: 12px; color: var(--white); }
+    .problem-card p { font-size: 0.88rem; color: var(--white-dim); line-height: 1.7; }
+
+    /* ─── SOLUTION ─── */
+    .solution-inner {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 80px;
+      align-items: center;
+    }
+    .solution-list { list-style: none; margin-top: 32px; display: flex; flex-direction: column; gap: 20px; }
+    .solution-list li {
+      display: flex; align-items: flex-start; gap: 16px;
+      padding: 20px; background: var(--dark-3); border: 1px solid var(--border);
+      border-radius: 8px; transition: background var(--transition);
+    }
+    .solution-list li:hover { background: var(--dark-4); }
+    .sol-icon { font-size: 1.4rem; flex-shrink: 0; margin-top: 2px; }
+    .sol-text h4 { font-size: 1rem; font-weight: 500; margin-bottom: 4px; font-family: 'DM Sans', sans-serif; }
+    .sol-text p { font-size: 0.83rem; color: var(--white-dim); }
+    /* Orbit diagram */
+    .orbit-wrap {
+      position: relative; width: 100%; aspect-ratio: 1;
+      max-width: 420px; margin: 0 auto;
+    }
+    .orbit-center {
+      position: absolute; top: 50%; left: 50%;
+      transform: translate(-50%,-50%);
+      width: 110px; height: 110px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), #8B6914);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      font-family: 'Cormorant Garamond', serif; font-size: 1rem; font-weight: 700;
+      color: var(--dark); text-align: center; z-index: 5;
+      box-shadow: 0 0 60px rgba(201,168,76,0.3);
+    }
+    .orbit-center span { font-size: 0.65rem; font-family: 'DM Sans', sans-serif; font-weight: 500; letter-spacing: 0.05em; }
+    .orbit-ring {
+      position: absolute; top: 50%; left: 50%;
+      border-radius: 50%; border: 1px dashed var(--border);
+      transform: translate(-50%,-50%);
+    }
+    .ring-1 { width: 220px; height: 220px; animation: spin 20s linear infinite; }
+    .ring-2 { width: 340px; height: 340px; animation: spin 30s linear infinite reverse; }
+    .orbit-node {
+      position: absolute; transform: translate(-50%,-50%);
+      width: 70px; height: 70px; border-radius: 50%;
+      background: var(--dark-3); border: 1px solid var(--border);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      font-size: 0.6rem; text-align: center; gap: 3px; color: var(--white-dim);
+      transition: border-color 0.3s, transform 0.3s;
+    }
+    .orbit-node:hover { border-color: var(--gold); transform: translate(-50%,-50%) scale(1.1); }
+    .orbit-node .ni { font-size: 1.1rem; }
+    /* positions for ring-1 nodes (2 nodes) */
+    .n1 { top: 0%; left: 50%; }
+    .n2 { top: 100%; left: 50%; }
+    /* positions for ring-2 nodes (4 nodes) */
+    .n3 { top: 12%; left: 85%; }
+    .n4 { top: 85%; left: 80%; }
+    .n5 { top: 85%; left: 20%; }
+    .n6 { top: 12%; left: 15%; }
+
+    /* ─── SERVICES ─── */
+    .services { background: var(--dark-2); }
+    .tab-nav {
+      display: flex; gap: 8px; flex-wrap: wrap; margin: 48px 0 40px;
+    }
+    .tab-btn {
+      padding: 10px 22px; border: 1px solid rgba(255,255,255,0.12);
+      background: transparent; color: var(--white-dim);
+      font-family: 'DM Sans', sans-serif; font-size: 0.83rem;
+      cursor: pointer; border-radius: 50px;
+      transition: all 0.3s; letter-spacing: 0.03em;
+    }
+    .tab-btn.active, .tab-btn:hover {
+      border-color: var(--gold); color: var(--gold);
+      background: var(--gold-dim);
+    }
+    .tab-content { display: none; animation: fadeUp 0.5s ease; }
+    .tab-content.active { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+    .tab-info h3 { font-size: 2rem; margin-bottom: 16px; }
+    .tab-info p { color: var(--white-dim); margin-bottom: 24px; font-size: 0.93rem; line-height: 1.8; }
+    .tab-info ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .tab-info ul li {
+      display: flex; align-items: center; gap: 12px;
+      font-size: 0.88rem; color: var(--white-dim);
+    }
+    .tab-info ul li::before { content: '◆'; color: var(--gold); font-size: 0.5rem; flex-shrink: 0; }
+    .tab-visual {
+      background: var(--dark-3); border: 1px solid var(--border);
+      border-radius: 16px; padding: 48px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 16px; min-height: 280px; text-align: center;
+    }
+    .tab-visual .big-icon { font-size: 4rem; }
+    .tab-visual .tag {
+      padding: 6px 16px; background: var(--gold-dim);
+      border: 1px solid var(--border); border-radius: 50px;
+      font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold);
+    }
+
+    /* ─── WHY SHIVORA ─── */
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; margin-top: 60px; }
+    .why-card {
+      padding: 36px 28px; background: var(--dark-3);
+      border: 1px solid rgba(255,255,255,0.05); border-radius: var(--radius);
+      text-align: center; transition: transform 0.3s, border-color 0.3s;
+    }
+    .why-card:hover { transform: translateY(-6px); border-color: var(--border); }
+    .why-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3.5rem; font-weight: 700; color: var(--gold); line-height: 1;
+    }
+    .why-card h4 { font-size: 1rem; margin: 12px 0 8px; font-family: 'DM Sans', sans-serif; font-weight: 500; }
+    .why-card p { font-size: 0.82rem; color: var(--white-dim); }
+
+    /* ─── TRACTION ─── */
+    .traction { background: var(--dark-2); }
+    .traction-numbers {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 2px; margin-bottom: 60px;
+      border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden;
+    }
+    .traction-stat {
+      padding: 40px 24px; text-align: center; background: var(--dark-3);
+      border-right: 1px solid var(--border);
+    }
+    .traction-stat:last-child { border-right: none; }
+    .traction-stat .big { font-family: 'Cormorant Garamond', serif; font-size: 3rem; font-weight: 700; color: var(--gold); }
+    .traction-stat .lbl { font-size: 0.78rem; color: var(--white-dim); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 6px; }
+    .testimonials { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .testi-card {
+      padding: 32px; background: var(--dark-3); border: 1px solid rgba(255,255,255,0.06);
+      border-radius: var(--radius); transition: border-color 0.3s;
+      position: relative;
+    }
+    .testi-card:hover { border-color: var(--border); }
+    .testi-card::before {
+      content: '"'; font-family: 'Cormorant Garamond', serif;
+      font-size: 5rem; color: var(--gold); opacity: 0.2;
+      position: absolute; top: 10px; left: 20px; line-height: 1;
+    }
+    .testi-text { font-size: 0.9rem; color: var(--white-dim); line-height: 1.8; margin-bottom: 20px; position: relative; z-index: 1; }
+    .testi-author { display: flex; align-items: center; gap: 12px; }
+    .testi-avatar {
+      width: 42px; height: 42px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), #6B4E10);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-weight: 700;
+      color: var(--dark);
+    }
+    .testi-name { font-size: 0.88rem; font-weight: 500; }
+    .testi-role { font-size: 0.75rem; color: var(--white-dim); }
+
+    /* ─── WORKFLOW ─── */
+    .workflow-steps {
+      display: flex; gap: 0; margin-top: 60px; position: relative;
+      flex-wrap: wrap;
+    }
+    .workflow-step {
+      flex: 1; min-width: 160px; padding: 32px 24px; text-align: center;
+      background: var(--dark-3); border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      border-left: 1px solid var(--border);
+      position: relative; transition: background 0.3s;
+    }
+    .workflow-step:last-child { border-right: 1px solid var(--border); border-radius: 0 var(--radius) var(--radius) 0; }
+    .workflow-step:first-child { border-radius: var(--radius) 0 0 var(--radius); }
+    .workflow-step:hover { background: var(--dark-4); }
+    .workflow-step::after {
+      content: '→'; position: absolute; right: -14px; top: 50%;
+      transform: translateY(-50%); color: var(--gold); font-size: 1.2rem; z-index: 2;
+    }
+    .workflow-step:last-child::after { display: none; }
+    .step-num {
+      font-family: 'Cormorant Garamond', serif; font-size: 2rem;
+      font-weight: 700; color: var(--gold); opacity: 0.4;
+    }
+    .step-icon { font-size: 1.8rem; margin: 8px 0; }
+    .step-name { font-size: 0.88rem; font-weight: 500; margin-bottom: 8px; }
+    .step-desc { font-size: 0.75rem; color: var(--white-dim); }
+
+    
+
+    /* ─── COMPARISON ─── */
+    .comparison table {
+      width: 100%; border-collapse: separate; border-spacing: 0;
+      margin-top: 60px; border-radius: var(--radius); overflow: hidden;
+    }
+    .comparison th {
+      padding: 20px 24px; background: var(--dark-3);
+      font-family: 'DM Sans', sans-serif; font-weight: 500;
+      font-size: 0.88rem; text-align: center; letter-spacing: 0.05em;
+      border-bottom: 1px solid var(--border);
+    }
+    .comparison th:first-child { text-align: left; }
+    .comparison th.highlight { color: var(--gold); border-top: 2px solid var(--gold); }
+    .comparison td {
+      padding: 16px 24px; border-bottom: 1px solid rgba(255,255,255,0.04);
+      font-size: 0.85rem; text-align: center; color: var(--white-dim);
+      background: var(--dark-3);
+    }
+    .comparison td:first-child { text-align: left; color: var(--white); font-weight: 400; }
+    .comparison td.highlight { color: var(--gold); background: rgba(201,168,76,0.04); }
+    .comparison td.check { color: #4ade80; }
+    .comparison td.cross { color: #f87171; }
+    .comparison tr:last-child td { border-bottom: none; }
+
+    /* ─── USE CASES ─── */
+    .cases { background: var(--dark-2); }
+    .cases-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 60px; }
+    .case-card {
+      border-radius: var(--radius); overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.06); background: var(--dark-3);
+      transition: transform 0.3s, border-color 0.3s;
+    }
+    .case-card:hover { transform: translateY(-6px); border-color: var(--border); }
+    .case-header {
+      padding: 40px 32px; font-size: 3rem;
+      background: linear-gradient(135deg, var(--dark-4), var(--dark-3));
+      border-bottom: 1px solid var(--border);
+      display: flex; flex-direction: column; gap: 12px;
+    }
+    .case-title { font-size: 1.4rem; font-family: 'Cormorant Garamond', serif; color: var(--white); }
+    .case-body { padding: 24px 32px; }
+    .case-body p { font-size: 0.85rem; color: var(--white-dim); line-height: 1.7; margin-bottom: 16px; }
+    .case-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .case-tag {
+      padding: 4px 12px; background: var(--gold-dim);
+      border: 1px solid var(--border); border-radius: 50px;
+      font-size: 0.7rem; color: var(--gold); letter-spacing: 0.05em;
+    }
+
+    /* ─── TEAM ─── */
+    .team-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-bottom: 60px; }
+    .team-roles { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+    .role-card {
+      padding: 28px 24px; background: var(--dark-3);
+      border: 1px solid rgba(255,255,255,0.05); border-radius: var(--radius);
+      text-align: center; transition: border-color 0.3s, transform 0.3s;
+    }
+    .role-card:hover { border-color: var(--border); transform: translateY(-4px); }
+    .role-icon { font-size: 2rem; margin-bottom: 12px; }
+    .role-title { font-size: 0.88rem; font-weight: 500; margin-bottom: 4px; }
+    .role-count { font-size: 0.75rem; color: var(--gold); }
+
+    /* ─── LOCATION ─── */
+    .location { background: var(--dark-2); }
+    .location-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+    .map-placeholder {
+      border-radius: var(--radius); overflow: hidden;
+      border: 1px solid var(--border); background: var(--dark-3);
+      aspect-ratio: 4/3; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 16px;
+      position: relative;
+    }
+    .map-pin { font-size: 3rem; animation: bounce 2s infinite; }
+    .map-label { font-size: 0.85rem; color: var(--white-dim); text-align: center; }
+    .map-label strong { color: var(--gold); display: block; font-size: 1.1rem; font-family: 'Cormorant Garamond', serif; }
+    .cities { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+    .city-pill {
+      padding: 8px 20px; border: 1px solid var(--border);
+      border-radius: 50px; font-size: 0.8rem; color: var(--white-dim);
+      background: var(--gold-dim); transition: color 0.3s;
+    }
+    .city-pill.home { color: var(--gold); border-color: var(--gold); }
+    .city-pill:hover { color: var(--gold); }
+
+    /* ─── VISION ─── */
+    .vision-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .vision-points { display: flex; flex-direction: column; gap: 24px; margin-top: 40px; }
+    .vision-point { display: flex; gap: 20px; align-items: flex-start; }
+    .vp-num {
+      font-family: 'Cormorant Garamond', serif; font-size: 1.8rem;
+      font-weight: 700; color: var(--gold); opacity: 0.4;
+      line-height: 1; flex-shrink: 0; width: 32px;
+    }
+    .vp-text h4 { font-size: 1rem; font-weight: 500; font-family: 'DM Sans', sans-serif; margin-bottom: 4px; }
+    .vp-text p { font-size: 0.83rem; color: var(--white-dim); }
+    .vision-quote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 3.5vw, 2.8rem); font-weight: 300; font-style: italic;
+      color: var(--white); line-height: 1.3;
+    }
+    .vision-quote span { color: var(--gold); }
+
+    /* ─── CTA ─── */
+    .final-cta {
+      background: linear-gradient(160deg, #0f0c04 0%, #0A0A0A 50%, #0c0b04 100%);
+      text-align: center; position: relative; overflow: hidden;
+    }
+    .cta-glow {
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+      width: 600px; height: 600px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(201,168,76,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .final-cta h2 {
+      font-size: clamp(2.2rem, 5vw, 4rem); margin-bottom: 20px;
+      position: relative; z-index: 1;
+    }
+    .final-cta p { color: var(--white-dim); max-width: 500px; margin: 0 auto 48px; position: relative; z-index: 1; }
+    .cta-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; position: relative; z-index: 1; }
+    .btn-wa {
+      padding: 18px 44px; background: #25D366; color: #fff;
+      font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 0.9rem;
+      letter-spacing: 0.05em; text-transform: uppercase;
+      border: none; border-radius: 4px; cursor: pointer; text-decoration: none;
+      display: flex; align-items: center; gap: 10px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .btn-wa:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(37,211,102,0.3); }
+    .contact-row { display: flex; gap: 32px; justify-content: center; margin-top: 48px; flex-wrap: wrap; position: relative; z-index: 1; }
+    .contact-item { display: flex; align-items: center; gap: 10px; font-size: 0.85rem; color: var(--white-dim); text-decoration: none; transition: color 0.3s; }
+    .contact-item:hover { color: var(--gold); }
+    .contact-item .ci { font-size: 1.1rem; }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--dark); border-top: 1px solid var(--border);
+      padding: 48px 60px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 24px;
+    }
+    .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-weight: 700; color: var(--gold); }
+    .footer-copy { font-size: 0.78rem; color: var(--white-dim); }
+    .footer-links { display: flex; gap: 24px; }
+    .footer-links a { font-size: 0.78rem; color: var(--white-dim); text-decoration: none; transition: color 0.3s; }
+    .footer-links a:hover { color: var(--gold); }
+
+    /* ─── FLOATING BUTTON ─── */
+    .float-wa {
+      position: fixed; bottom: 28px; right: 28px; z-index: 999;
+      width: 58px; height: 58px; border-radius: 50%;
+      background: #25D366; color: white;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem; text-decoration: none;
+      box-shadow: 0 4px 24px rgba(37,211,102,0.4);
+      transition: transform 0.3s, box-shadow 0.3s;
+      animation: pulse-wa 3s infinite;
+    }
+    .float-wa:hover { transform: scale(1.1); box-shadow: 0 8px 40px rgba(37,211,102,0.5); }
+    .float-wa::after {
+      content: 'Chat Now'; position: absolute; right: 68px;
+      background: #25D366; color: white; padding: 6px 14px; border-radius: 20px;
+      font-size: 0.78rem; font-weight: 500; white-space: nowrap;
+      opacity: 0; transition: opacity 0.3s; pointer-events: none;
+    }
+    .float-wa:hover::after { opacity: 1; }
+
+    /* ─── ANIMATIONS ─── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes scrollPulse {
+      0%,100% { opacity: 0; transform: scaleY(0) translateY(0); }
+      50% { opacity: 1; transform: scaleY(1) translateY(10px); }
+    }
+    @keyframes spin { from { transform: translate(-50%,-50%) rotate(0deg); } to { transform: translate(-50%,-50%) rotate(360deg); } }
+    @keyframes bounce { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    @keyframes pulse-wa {
+      0%,100% { box-shadow: 0 4px 24px rgba(37,211,102,0.4); }
+      50% { box-shadow: 0 4px 40px rgba(37,211,102,0.7); }
+    }
+    .reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ─── MOBILE ─── */
+    @media (max-width: 900px) {
+      nav { padding: 16px 24px; }
+      nav.scrolled { padding: 12px 24px; }
+      .nav-links, .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      .mobile-menu {
+        display: none; position: fixed; inset: 0; z-index: 99;
+        background: var(--dark); flex-direction: column;
+        align-items: center; justify-content: center; gap: 36px;
+      }
+      .mobile-menu.open { display: flex; }
+      .mobile-menu a {
+        font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--white);
+        text-decoration: none; transition: color 0.3s;
+      }
+      .mobile-menu a:hover { color: var(--gold); }
+      section { padding: 70px 24px; }
+      .hero { padding: 100px 24px 70px; }
+      .hero-stats { gap: 32px; }
+      .solution-inner, .tab-content.active, .team-intro, .location-inner, .vision-inner { grid-template-columns: 1fr; gap: 40px; }
+      .comparison { overflow-x: auto; }
+      footer { padding: 40px 24px; flex-direction: column; text-align: center; }
+      .workflow-steps { flex-direction: column; gap: 1px; }
+      .workflow-step { border-radius: 0 !important; border-right: 1px solid var(--border); }
+      .workflow-step::after { content: '↓'; right: auto; left: 50%; top: auto; bottom: -14px; transform: translateX(-50%); }
+      .workflow-step:last-child::after { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#why" onclick="closeMobile()">Why Us</a>
+  <a href="#workflow" onclick="closeMobile()">How We Work</a>
+  <a href="#team" onclick="closeMobile()">Team</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+  <a href="https://wa.me/917878439407" style="color:var(--gold)">WhatsApp</a>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="nav-logo" href="#">Shivora</a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#workflow">Process</a></li>
+    <li><a href="#team">Team</a></li>
+  </ul>
+  <a class="nav-cta" href="#contact">Get in Touch</a>
+  <div class="hamburger" id="hamburger" onclick="toggleMobile()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <h1 class="hero-title">Shivora<br><span>Hospitality</span></h1>
+    <p class="hero-tagline">"We Execute What Others Promise"</p>
+    <p class="hero-sub">Hospitality & Event Execution Experts in Jaipur<br>Your reliable backend powerhouse for flawless events.</p>
+    <div class="hero-buttons">
+      <a href="#services" class="btn-primary">Explore Services</a>
+      <a href="https://wa.me/917878439407" class="btn-outline" target="_blank">💬 Chat on WhatsApp</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="num">100+</div><div class="label">Events Executed</div></div>
+      <div class="hero-stat"><div class="num">20+</div><div class="label">Trained Professionals</div></div>
+      <div class="hero-stat"><div class="num">3+</div><div class="label">Years Experience</div></div>
+      <div class="hero-stat"><div class="num">100%</div><div class="label">Execution Focused</div></div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="problem" id="problem">
+  <div class="container">
+    <span class="section-label reveal">The Problem</span>
+    <h2 class="section-title reveal">Events Fail at Execution,<br>Not Planning</h2>
+    <div class="section-divider reveal"></div>
+    <p class="section-sub reveal">Most event companies excel at selling but struggle when it's time to deliver. The gap between promise and reality costs clients money, reputation, and sleep.</p>
+    <div class="problem-grid">
+      <div class="problem-card reveal">
+        <div class="problem-icon">⚠️</div>
+        <h3>Execution Failures</h3>
+        <p>Plans look perfect on paper but fall apart on-ground. Poor coordination between teams leads to costly failures at the most critical moment.</p>
+      </div>
+      <div class="problem-card reveal">
+        <div class="problem-icon">🔗</div>
+        <h3>Vendor Mismanagement</h3>
+        <p>Multiple vendors, no single point of accountability. Timing mismatches, quality gaps, and no-shows destroy event experiences.</p>
+      </div>
+      <div class="problem-card reveal">
+        <div class="problem-icon">🔥</div>
+        <h3>Last-Minute Chaos</h3>
+        <p>Without a structured backend team, last-minute crises overwhelm planners — leading to compromises that tarnish the entire event.</p>
+      </div>
+      <div class="problem-card reveal">
+        <div class="problem-icon">🏗️</div>
+        <h3>No Reliable Backend</h3>
+        <p>Event companies and planners need a trusted execution partner who stays invisible but keeps everything running like clockwork.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="solution" id="solution">
+  <div class="container">
+    <div class="solution-inner">
+      <div>
+        <span class="section-label reveal">Our Solution</span>
+        <h2 class="section-title reveal">End-to-End Execution<br>Support You Can Trust</h2>
+        <div class="section-divider reveal"></div>
+        <p class="section-sub reveal">Shivora operates as the invisible engine behind your events — handling everything from vendor management to on-ground execution, so you can focus on your clients.</p>
+        <ul class="solution-list">
+          <li class="reveal">
+            <span class="sol-icon">🎯</span>
+            <div class="sol-text"><h4>Complete Backend Execution</h4><p>Full on-ground team for seamless day-of delivery</p></div>
+          </li>
+          <li class="reveal">
+            <span class="sol-icon">🤝</span>
+            <div class="sol-text"><h4>White-Label Shadow Support</h4><p>We work behind the scenes under your brand</p></div>
+          </li>
+          <li class="reveal">
+            <span class="sol-icon">📋</span>
+            <div class="sol-text"><h4>Vendor & Logistics Control</h4><p>Single point of contact for all vendor coordination</p></div>
+          </li>
+          <li class="reveal">
+            <span class="sol-icon">📞</span>
+            <div class="sol-text"><h4>RSVP & Guest Management</h4><p>Professional guest handling from invite to arrival</p></div>
+          </li>
+        </ul>
+      </div>
+      <div class="orbit-wrap reveal">
+        <div class="orbit-ring ring-1">
+          <div class="orbit-node n1"><span class="ni">📋</span><span>RSVP</span></div>
+          <div class="orbit-node n2"><span class="ni">🚚</span><span>Logistics</span></div>
+        </div>
+        <div class="orbit-ring ring-2">
+          <div class="orbit-node n3"><span class="ni">🏪</span><span>Vendors</span></div>
+          <div class="orbit-node n4"><span class="ni">🎭</span><span>Rituals</span></div>
+          <div class="orbit-node n5"><span class="ni">👥</span><span>Guests</span></div>
+          <div class="orbit-node n6"><span class="ni">🎪</span><span>On-Ground</span></div>
+        </div>
+        <div class="orbit-center">Shivora<span>CORE</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="container">
+    <span class="section-label reveal">What We Offer</span>
+    <h2 class="section-title reveal">Service Explorer</h2>
+    <div class="section-divider reveal"></div>
+    <p class="section-sub reveal">Tap into any service to understand how Shivora adds value to your events.</p>
+    <div class="tab-nav reveal">
+      <button class="tab-btn active" onclick="switchTab('shadow')">Shadow Support</button>
+      <button class="tab-btn" onclick="switchTab('vendor')">Vendor Management</button>
+      <button class="tab-btn" onclick="switchTab('rsvp')">RSVP Handling</button>
+      <button class="tab-btn" onclick="switchTab('logistics')">Logistics</button>
+      <button class="tab-btn" onclick="switchTab('onground')">On-Ground Execution</button>
+      <button class="tab-btn" onclick="switchTab('ritual')">Ritual Management</button>
+    </div>
+    <div id="tab-shadow" class="tab-content active">
+      <div class="tab-info">
+        <h3>Shadow Support</h3>
+        <p>We operate invisibly under your brand — your clients see you, we make it happen. Perfect for event agencies that need a reliable execution arm without building an in-house team.</p>
+        <ul>
+          <li>Fully white-labelled backend operations</li>
+          <li>Your branding, our execution expertise</li>
+          <li>NDA-backed confidentiality guaranteed</li>
+          <li>Scale up for large events without hiring</li>
+          <li>Seamless coordination with your client-facing team</li>
+        </ul>
+      </div>
+          </div>
+    <div id="tab-vendor" class="tab-content">
+      <div class="tab-info">
+        <h3>Vendor Management</h3>
+        <p>From sourcing and briefing to quality checks and final payment coordination — we manage your entire vendor ecosystem with a single point of accountability.</p>
+        <ul>
+          <li>Pre-vetted vendor network in Jaipur & nearby</li>
+          <li>Contract and timeline management</li>
+          <li>Quality checks and compliance monitoring</li>
+          <li>Real-time vendor status updates</li>
+          <li>Backup vendor protocols for zero downtime</li>
+        </ul>
+      </div>
+         </div>
+    <div id="tab-rsvp" class="tab-content">
+      <div class="tab-info">
+        <h3>RSVP Handling</h3>
+        <p>Professional guest communication from initial invite to post-event follow-up. We manage every touchpoint to ensure guests have a premium experience from the first interaction.</p>
+        <ul>
+          <li>Personalized guest outreach and confirmation</li>
+          <li>Dietary, seating, and special requirement tracking</li>
+          <li>Real-time RSVP dashboard and reporting</li>
+          <li>Day-of check-in management</li>
+          <li>Post-event thank you communications</li>
+        </ul>
+      </div>
+     
+    </div>
+    <div id="tab-logistics" class="tab-content">
+      <div class="tab-info">
+        <h3>Logistics Management</h3>
+        <p>Moving people, equipment, and materials with military precision. Our logistics team ensures everything is where it needs to be, exactly when it's needed.</p>
+        <ul>
+          <li>Venue setup and breakdown coordination</li>
+          <li>Equipment transport and inventory tracking</li>
+          <li>Guest transportation management</li>
+          <li>Catering and F&B logistics</li>
+          <li>On-day logistics command center</li>
+        </ul>
+      </div>
+          </div>
+    <div id="tab-onground" class="tab-content">
+      <div class="tab-info">
+        <h3>On-Ground Execution</h3>
+        <p>The real test of any event is execution on the day. Our trained on-ground team handles every detail in real time — so nothing goes unnoticed, no problem goes unsolved.</p>
+        <ul>
+          <li>Dedicated on-ground manager per function</li>
+          <li>Live issue resolution protocols</li>
+          <li>Crowd and flow management</li>
+          <li>AV, decor, and setup supervision</li>
+          <li>Emergency contingency execution</li>
+        </ul>
+      </div>
+          </div>
+    <div id="tab-ritual" class="tab-content">
+      <div class="tab-info">
+        <h3>Ritual Management</h3>
+        <p>Weddings are sacred. Our ritual management team ensures every ceremony — from Haldi to Pheras — runs with cultural sensitivity, perfect timing, and heartfelt precision.</p>
+        <ul>
+          <li>Detailed ritual schedule and runsheet</li>
+          <li>Pandit/officiant coordination</li>
+          <li>Family and guest cue management</li>
+          <li>Cultural protocol adherence</li>
+          <li>Photography/video timing sync</li>
+        </ul>
+      </div>
+          </div>
+  </div>
+</section>
+
+<!-- WHY SHIVORA -->
+<section id="why">
+  <div class="container">
+    <span class="section-label reveal">Why Shivora</span>
+    <h2 class="section-title reveal">Built Different.<br>Execution-First.</h2>
+    <div class="section-divider reveal"></div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-num">20+</div>
+        <h4>Trained Professionals</h4>
+        <p>Specialized team members trained in hospitality, event logistics, and guest management.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">3+</div>
+        <h4>Years of Experience</h4>
+        <p>Freelance execution experience across weddings, corporate events, and private functions.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">100%</div>
+        <h4>Execution Focused</h4>
+        <p>We don't plan. We don't sell. We execute — and we do it better than anyone in Jaipur.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">1:1</div>
+        <h4>Function Managers</h4>
+        <p>Dedicated manager assigned per function ensures accountability at every event segment.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">0</div>
+        <h4>Execution Gaps</h4>
+        <p>Structured SOPs for every event type eliminate surprises and execution failures.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">∞</div>
+        <h4>Reliability</h4>
+        <p>Once we commit, we deliver. Our clients trust us as their single source of execution truth.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- WORKFLOW -->
+<section id="workflow">
+  <div class="container">
+    <span class="section-label reveal">How We Work</span>
+    <h2 class="section-title reveal">From Inquiry to Flawless Closure</h2>
+    <div class="section-divider reveal"></div>
+    <p class="section-sub reveal">Our structured 5-step execution framework ensures every event is delivered without surprises.</p>
+    <div class="workflow-steps reveal">
+      <div class="workflow-step">
+        <div class="step-num">01</div>
+        <div class="step-icon">📩</div>
+        <div class="step-name">Inquiry</div>
+        <div class="step-desc">Share event details via WhatsApp or email. We respond within 2 hours.</div>
+      </div>
+      <div class="workflow-step">
+        <div class="step-num">02</div>
+        <div class="step-icon">📐</div>
+        <div class="step-name">Planning</div>
+        <div class="step-desc">Detailed runsheet, team allocation, and vendor briefing finalized.</div>
+      </div>
+      <div class="workflow-step">
+        <div class="step-num">03</div>
+        <div class="step-icon">⚙️</div>
+        <div class="step-name">Pre-Execution</div>
+        <div class="step-desc">Venue setup, vendor confirmations, RSVP final checks done.</div>
+      </div>
+      <div class="workflow-step">
+        <div class="step-num">04</div>
+        <div class="step-icon">🎯</div>
+        <div class="step-name">Execution</div>
+        <div class="step-desc">On-ground team deployed. Real-time coordination throughout the event.</div>
+      </div>
+      <div class="workflow-step">
+        <div class="step-num">05</div>
+        <div class="step-icon">✅</div>
+        <div class="step-name">Closure</div>
+        <div class="step-desc">Post-event debrief, vendor settlement, and client feedback collected.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- COMPARISON -->
+<section class="comparison" id="comparison">
+  <div class="container">
+    <span class="section-label reveal">Competitive Advantage</span>
+    <h2 class="section-title reveal">Why Shivora Wins Every Time</h2>
+    <div class="section-divider reveal"></div>
+    <div class="reveal" style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th class="highlight">✦ Shivora</th>
+            <th>Event Companies</th>
+            <th>Freelancers</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Dedicated execution team</td><td class="highlight check">✓ Always</td><td class="cross">✗ Rarely</td><td class="cross">✗ No</td></tr>
+          <tr><td>White-label capability</td><td class="highlight check">✓ Full</td><td class="cross">✗ Never</td><td>⚠ Limited</td></tr>
+          <tr><td>Function-specific managers</td><td class="highlight check">✓ Yes</td><td class="cross">✗ No</td><td class="cross">✗ No</td></tr>
+          <tr><td>Structured SOPs & runsheets</td><td class="highlight check">✓ Always</td><td>⚠ Sometimes</td><td class="cross">✗ Rarely</td></tr>
+          <tr><td>Vendor backup protocols</td><td class="highlight check">✓ Built-in</td><td class="cross">✗ No</td><td class="cross">✗ No</td></tr>
+          <tr><td>Scalable for large events</td><td class="highlight check">✓ 20+ team</td><td class="check">✓ Yes</td><td class="cross">✗ No</td></tr>
+          <tr><td>100% execution focus</td><td class="highlight check">✓ Core model</td><td class="cross">✗ Split focus</td><td class="cross">✗ Part-time</td></tr>
+          <tr><td>B2B partnership ready</td><td class="highlight check">✓ Designed for it</td><td class="cross">✗ Competitor</td><td>⚠ Maybe</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- USE CASES -->
+<section class="cases" id="cases">
+  <div class="container">
+    <span class="section-label reveal">Use Cases</span>
+    <h2 class="section-title reveal">Events We Power</h2>
+    <div class="section-divider reveal"></div>
+    <div class="cases-grid">
+      <div class="case-card reveal">
+        <div class="case-header">
+          <span>💍</span>
+          <span class="case-title">Weddings</span>
+        </div>
+        <div class="case-body">
+          <p>From intimate ceremonies to grand Rajasthani weddings — we manage every ritual, vendor, and logistics touchpoint so families can simply celebrate.</p>
+          <div class="case-tags">
+            <span class="case-tag">Ritual Management</span>
+            <span class="case-tag">RSVP</span>
+            <span class="case-tag">Vendor Coordination</span>
+            <span class="case-tag">Pheras & Ceremonies</span>
+          </div>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <div class="case-header">
+          <span>🏢</span>
+          <span class="case-title">Corporate Events</span>
+        </div>
+        <div class="case-body">
+          <p>Product launches, conferences, team off-sites, award nights — we bring the execution precision that corporate clients demand with zero room for error.</p>
+          <div class="case-tags">
+            <span class="case-tag">AV Management</span>
+            <span class="case-tag">Guest Experience</span>
+            <span class="case-tag">Logistics</span>
+            <span class="case-tag">On-Ground Team</span>
+          </div>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <div class="case-header">
+          <span>🎉</span>
+          <span class="case-title">Private Events</span>
+        </div>
+        <div class="case-body">
+          <p>Birthday celebrations, anniversary parties, private dinners, milestone events — every private event deserves the same precision as a large-scale production.</p>
+          <div class="case-tags">
+            <span class="case-tag">Intimate Setup</span>
+            <span class="case-tag">Catering Logistics</span>
+            <span class="case-tag">Decor Management</span>
+            <span class="case-tag">Guest Handling</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+  <div class="container">
+    <div class="team-intro">
+      <div>
+        <span class="section-label reveal">Our Team</span>
+        <h2 class="section-title reveal">20+ Specialists,<br>One Mission</h2>
+        <div class="section-divider reveal"></div>
+        <p class="section-sub reveal">Every team member at Shivora is trained for a specific function. We don't believe in generalists on the ground — we believe in specialists who know their domain inside out.</p>
+      </div>
+      <div class="why-card reveal" style="text-align:center;padding:48px;">
+        <div style="font-size:4rem;">👥</div>
+        <div class="why-num" style="margin-top:16px;">20+</div>
+        <h4 style="font-size:1.1rem;margin:8px 0;">Execution Professionals</h4>
+        <p>Trained, tested, and event-ready at all times.</p>
+      </div>
+    </div>
+    <div class="team-roles">
+      <div class="role-card reveal">
+        <div class="role-icon">⚙️</div>
+        <div class="role-title">Operations Team</div>
+        <div class="role-count">6–8 Members</div>
+      </div>
+      <div class="role-card reveal">
+        <div class="role-icon">🏪</div>
+        <div class="role-title">Vendor Management</div>
+        <div class="role-count">4–5 Members</div>
+      </div>
+      <div class="role-card reveal">
+        <div class="role-icon">🚚</div>
+        <div class="role-title">Logistics Team</div>
+        <div class="role-count">4–5 Members</div>
+      </div>
+      <div class="role-card reveal">
+        <div class="role-icon">💬</div>
+        <div class="role-title">Client Handling</div>
+        <div class="role-count">3–4 Members</div>
+      </div>
+      <div class="role-card reveal">
+        <div class="role-icon">🪔</div>
+        <div class="role-title">Ritual Specialists</div>
+        <div class="role-count">2–3 Members</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location" id="location">
+  <div class="container">
+    <div class="location-inner">
+      <div>
+        <span class="section-label reveal">Where We Are</span>
+        <h2 class="section-title reveal">Based in Jaipur.<br>Serving Across India.</h2>
+        <div class="section-divider reveal"></div>
+        <p class="section-sub reveal">Jaipur is the heartland of grand events and royal celebrations. We know this city — its vendors, its venues, its rhythms — better than anyone. And we're expanding.</p>
+        <div class="cities reveal">
+          <span class="city-pill home">📍 Jaipur (HQ)</span>
+          <span class="city-pill">Delhi NCR</span>
+          <span class="city-pill">Jodhpur</span>
+          <span class="city-pill">Udaipur</span>
+          <span class="city-pill">Mumbai</span>
+          <span class="city-pill">+ More Coming</span>
+        </div>
+      </div>
+      <div class="map-placeholder reveal">
+        <div class="map-pin">📍</div>
+        <div class="map-label"><strong>Jaipur, Rajasthan</strong>Event Execution Headquarters<br>Serving clients across Rajasthan & beyond</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION -->
+<section id="vision">
+  <div class="container">
+    <div class="vision-inner">
+      <div>
+        <span class="section-label reveal">Our Vision</span>
+        <h2 class="section-title reveal">The Backbone of India's<br>Event Industry</h2>
+        <div class="section-divider reveal"></div>
+        <div class="vision-points">
+          <div class="vision-point reveal">
+            <div class="vp-num">01</div>
+            <div class="vp-text"><h4>National Expansion</h4><p>Build execution hubs in 10+ major Indian cities within 3 years.</p></div>
+          </div>
+          <div class="vision-point reveal">
+            <div class="vp-num">02</div>
+            <div class="vp-text"><h4>Structured Execution Systems</h4><p>Develop repeatable SOPs that eliminate human error from event management.</p></div>
+          </div>
+          <div class="vision-point reveal">
+            <div class="vp-num">03</div>
+            <div class="vp-text"><h4>Preferred B2B Partner</h4><p>Become the go-to execution partner for India's top event management companies.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <p class="vision-quote">"To be the invisible force behind every <span>unforgettable event</span> in India."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta" id="contact">
+  <div class="cta-glow"></div>
+  <div class="container">
+    <span class="section-label reveal" style="display:block;text-align:center;">Ready to Begin?</span>
+    <h2 class="reveal">Let's Execute Your<br>Next Event <span style="color:var(--gold)">Flawlessly</span></h2>
+    <p class="reveal">Whether you're an event company, a corporate, or planning a private celebration — Shivora is ready to be your execution partner. Reach out today.</p>
+    <div class="cta-buttons reveal">
+      <a href="https://wa.me/917878439407" class="btn-wa" target="_blank">
+        <span>💬</span> Chat on WhatsApp
+      </a>
+      <a href="tel:+917878439407" class="btn-primary">📞 Book a Call</a>
+    </div>
+    <div class="contact-row reveal">
+      <a href="tel:+917878439407" class="contact-item"><span class="ci">📞</span> +91 78784 39407</a>
+      <a href="mailto:sharmaad328@gmail.com" class="contact-item"><span class="ci">✉️</span> sharmaad328@gmail.com</a>
+      <span class="contact-item"><span class="ci">📍</span> Jaipur, Rajasthan, India</span>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Shivora Hospitality</div>
+  <div class="footer-copy">© 2024 Shivora Hospitality. All rights reserved. Jaipur, India.</div>
+  <div class="footer-links">
+    <a href="#services">Services</a>
+    <a href="#why">About</a>
+    <a href="#contact">Contact</a>
+    <a href="https://wa.me/917878439407" target="_blank">WhatsApp</a>
+  </div>
+</footer>
+
+<!-- FLOATING WA -->
+<a href="https://wa.me/917878439407" class="float-wa" target="_blank" title="Chat on WhatsApp">💬</a>
+
+<script>
+  // Navbar scroll
+  window.addEventListener('scroll', () => {
+    document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+  });
+
+  // Reveal on scroll
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 60);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+
+  // Tabs
+  function switchTab(id) {
+    document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('tab-' + id).classList.add('active');
+    event.target.classList.add('active');
+  }
+
+  // Mobile menu
+  function toggleMobile() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+  function closeMobile() {
+    document.getElementById('mobileMenu').classList.remove('open');
+  }
+</script>
+</body>
+</html>
